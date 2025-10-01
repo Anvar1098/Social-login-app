@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+</head>
+<body style="
+  font-family: Arial, sans-serif; 
+  height: 100vh; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  background: linear-gradient(135deg, #00134B, #3B5998);
+">
+
+  <div style="
+    background: white; 
+    padding: 40px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+    width: 400px; 
+    text-align: center;
+  ">
+    <h1 style="margin-bottom: 30px; color: #00134B;">Login</h1>
+    
+    <!-- Email/Password Form -->
+    <form action="/login" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+      <input type="email" name="email" placeholder="Email" required style="
+        padding: 10px; 
+        border-radius: 6px; 
+        border: 1px solid #ccc;
+      ">
+      <input type="password" name="password" placeholder="Password" required style="
+        padding: 10px; 
+        border-radius: 6px; 
+        border: 1px solid #ccc;
+      ">
+      <button type="submit" style="
+        padding: 12px; 
+        background-color: #00134B; 
+        color: white; 
+        border: none; 
+        border-radius: 6px; 
+        cursor: pointer; 
+        font-weight: bold;
+      ">
+        Login
+      </button>
+    </form>
+
+    <p style="margin: 20px 0; color: #555;">Or login with</p>
+
+    <!-- Social Login Buttons -->
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-around; gap: 10px;">
+      <a href="/auth/google" style="
+        flex: 1; text-align: center;
+        padding: 10px 0; 
+        background-color: #DB4437; 
+        color: white; 
+        border-radius: 6px; 
+        text-decoration: none;
+      ">Google</a>
+
+      <a href="/auth/facebook" style="
+        flex: 1; text-align: center;
+        padding: 10px 0; 
+        background-color: #1877F2; 
+        color: white; 
+        border-radius: 6px; 
+        text-decoration: none;
+      ">Facebook</a>
+
+      <a href="/auth/apple" style="
+        flex: 1; text-align: center;
+        padding: 10px 0; 
+        background-color: #000; 
+        color: white; 
+        border-radius: 6px; 
+        text-decoration: none;
+      ">Apple</a>
+
+      <a href="/auth/naver" style="
+        flex: 1; text-align: center;
+        padding: 10px 0; 
+        background-color: #03C75A; 
+        color: white; 
+        border-radius: 6px; 
+        text-decoration: none;
+      ">Naver</a>
+
+      <a href="/auth/daum" style="
+        flex: 1; text-align: center;
+        padding: 10px 0; 
+        background-color: #FFCC00; 
+        color: #000; 
+        border-radius: 6px; 
+        text-decoration: none;
+      ">Daum</a>
+    </div>
+
+    <!-- Sign Up Link -->
+    <p style="margin-top: 15px;">
+      Don't have an account? <a href="/signup" style="color: #00134B; text-decoration: none;">Sign Up</a>
+    </p>
+
+    <% if (typeof error !=='undefined' ) { %>
+      <p style="color:red; margin-bottom: 10px;">
+        <%= error %>
+      </p>
+      <% } %>
+  </div>
+
+</body>
+</html>

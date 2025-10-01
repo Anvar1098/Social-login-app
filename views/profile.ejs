@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile</title>
+</head>
+<body style="
+  font-family: Arial, sans-serif; 
+  background: linear-gradient(135deg, #00134B, #3B5998); 
+  height: 100vh; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+">
+
+  <div style="
+    background: white; 
+    padding: 40px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+    width: 400px; 
+    text-align: center;
+  ">
+    <h1 style="color: #00134B; margin-bottom: 30px;">Profile</h1>
+
+    <p><strong>Name:</strong> <%= user ? user.name : 'Guest' %></p>
+    <p><strong>Email:</strong> <%= user ? user.email : '-' %></p>
+    <p><strong>Provider:</strong> <%= user ? user.provider : '-' %></p>
+    <!-- <p><strong>Token:</strong> <%= user ? user.token : '-' %></p> -->
+
+    <a href="/logout" style="
+      display: inline-block; 
+      margin-top: 25px; 
+      padding: 12px 20px; 
+      background-color: #00134B; 
+      color: white; 
+      text-decoration: none; 
+      border-radius: 6px;
+      font-weight: bold;
+    ">Logout</a>
+  </div>
+
+</body>
+</html>
